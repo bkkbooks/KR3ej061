@@ -1,0 +1,884 @@
+canonical_identifier: bkk:krp/KR3ej061/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ej061/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 幼科驚搐門
+  identifiers:
+    krp: KR3ej061
+  tags:
+    kr-categories: KR3ej
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ej061.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ej061_000-jc.yaml, hash: 'sha256:37635a674581776942d3da5f3d76b73ba232e509c9a3a7d9c7c238da9e4c6d33'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ej061_000-jc.markers.yaml, hash: 'sha256:be7d732cc1b3e655d6f5ea331324fc3f325a4cea4148950fd8ad7113a001c259'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 346
+  label: 敘
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d3.h1s1
+    span:
+    - body
+    - 346
+    - 1440
+  label: 一驚搐總括
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d3d4
+    span:
+    - body
+    - 459
+    - 551
+  label: 搐有真假
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d3d5
+    span:
+    - body
+    - 551
+    - 1068
+  label: 搐有陰陽
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d3d6
+    span:
+    - body
+    - 1068
+    - 1198
+  label: 搐有順逆
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d3d7
+    span:
+    - body
+    - 1198
+    - 1440
+  label: 治有次第
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d4.h1s1
+    span:
+    - body
+    - 1440
+    - 2597
+  label: 二本症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d4d4
+    span:
+    - body
+    - 1517
+    - 2212
+  label: 急驚
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d4d5
+    span:
+    - body
+    - 2212
+    - 2597
+  label: 慢驚
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5.h1s1
+    span:
+    - body
+    - 2597
+    - 6648
+  label: 三兼症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d4
+    span:
+    - body
+    - 2668
+    - 2706
+  label: 臍風發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d5
+    span:
+    - body
+    - 2706
+    - 2891
+  label: 月內發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d6
+    span:
+    - body
+    - 2891
+    - 3034
+  label: 變蒸發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d7
+    span:
+    - body
+    - 3034
+    - 3558
+  label: 驚恐發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d8
+    span:
+    - body
+    - 3558
+    - 3717
+  label: 外感發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d9
+    span:
+    - body
+    - 3717
+    - 4132
+  label: 內傷發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d10
+    span:
+    - body
+    - 4132
+    - 4414
+  label: 中暑發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d11
+    span:
+    - body
+    - 4414
+    - 4615
+  label: 霍亂髮搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d12
+    span:
+    - body
+    - 4615
+    - 4892
+  label: 吐瀉發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d13
+    span:
+    - body
+    - 4892
+    - 5056
+  label: 痢疾發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d14
+    span:
+    - body
+    - 5056
+    - 5374
+  label: 瘧疾發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d15
+    span:
+    - body
+    - 5374
+    - 5512
+  label: 疫病發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d16
+    span:
+    - body
+    - 5512
+    - 5675
+  label: 咳嗽發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d17
+    span:
+    - body
+    - 5675
+    - 5915
+  label: 丹毒發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d18
+    span:
+    - body
+    - 5915
+    - 6092
+  label: 瘡瘍發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d19
+    span:
+    - body
+    - 6092
+    - 6234
+  label: 痘疹發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d5d20
+    span:
+    - body
+    - 6234
+    - 6648
+  label: 麻疹發搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6.h1s1
+    span:
+    - body
+    - 6648
+    - 16034
+  label: 四餘症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d4
+    span:
+    - body
+    - 6714
+    - 6750
+  label: 搐久舌黑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d5
+    span:
+    - body
+    - 6750
+    - 6791
+  label: 搐久便秘
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d6
+    span:
+    - body
+    - 6791
+    - 6880
+  label: 搐久神昏有痰
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d7
+    span:
+    - body
+    - 6880
+    - 7027
+  label: 搐時鼻衄
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d8
+    span:
+    - body
+    - 7027
+    - 7087
+  label: 搐時失音
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d9
+    span:
+    - body
+    - 7087
+    - 7270
+  label: 搐後失音
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d10
+    span:
+    - body
+    - 7270
+    - 7284
+  label: 搐後目不明
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d11
+    span:
+    - body
+    - 7284
+    - 7317
+  label: 搐後瞳斜
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d12
+    span:
+    - body
+    - 7317
+    - 7339
+  label: 搐後睡眠不醒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d13
+    span:
+    - body
+    - 7339
+    - 7498
+  label: 搐後目動咬牙
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d14
+    span:
+    - body
+    - 7498
+    - 7529
+  label: 搐後唇內生瘡
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d15
+    span:
+    - body
+    - 7529
+    - 7649
+  label: 搐後餘熱
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d16
+    span:
+    - body
+    - 7649
+    - 7740
+  label: 搐後喘咳
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d17
+    span:
+    - body
+    - 7740
+    - 7815
+  label: 搐後消瘦昏憒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d18
+    span:
+    - body
+    - 7815
+    - 7862
+  label: 搐後食少形瘦
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d19
+    span:
+    - body
+    - 7862
+    - 7890
+  label: 搐後心神不寧
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d20
+    span:
+    - body
+    - 7890
+    - 7933
+  label: 搐後虛腫
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d21
+    span:
+    - body
+    - 7933
+    - 8032
+  label: 搐後癱瘓
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d22
+    span:
+    - body
+    - 8032
+    - 10004
+  label: 搐後成癇
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d23
+    span:
+    - body
+    - 10004
+    - 10090
+  label: 五類症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d24
+    span:
+    - body
+    - 10090
+    - 10299
+  label: 天釣類搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d25
+    span:
+    - body
+    - 10299
+    - 11093
+  label: 內釣類搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d26
+    span:
+    - body
+    - 11093
+    - 13374
+  label: 痙痓類搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d27
+    span:
+    - body
+    - 13374
+    - 14639
+  label: 客忤類搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d28
+    span:
+    - body
+    - 14639
+    - 15337
+  label: 中惡類搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d29
+    span:
+    - body
+    - 15337
+    - 15715
+  label: 白虎類搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d30
+    span:
+    - body
+    - 15715
+    - 15865
+  label: 蟲痛類搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d6d31
+    span:
+    - body
+    - 15865
+    - 16034
+  label: 馬脾風類搐
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7.h1s1
+    span:
+    - body
+    - 16034
+    - 20445
+  label: 六附方
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d2
+    span:
+    - body
+    - 16037
+    - 16095
+  label: 搐有真假門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d3
+    span:
+    - body
+    - 16095
+    - 16360
+  label: 搐有陰陽門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d4
+    span:
+    - body
+    - 16360
+    - 16932
+  label: 治有次第門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d5
+    span:
+    - body
+    - 16932
+    - 17057
+  label: 搐有順逆門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d6
+    span:
+    - body
+    - 17057
+    - 17074
+  label: 急驚門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d7
+    span:
+    - body
+    - 17074
+    - 17696
+  label: 慢驚門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d8
+    span:
+    - body
+    - 17696
+    - 17854
+  label: 月內發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d9
+    span:
+    - body
+    - 17854
+    - 17870
+  label: 變蒸發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d10
+    span:
+    - body
+    - 17870
+    - 17937
+  label: 聞非常之聲驚恐發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d11
+    span:
+    - body
+    - 17937
+    - 18312
+  label: 外感發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d12
+    span:
+    - body
+    - 18312
+    - 18658
+  label: 內傷發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d13
+    span:
+    - body
+    - 18658
+    - 18725
+  label: 中暑發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d14
+    span:
+    - body
+    - 18725
+    - 18838
+  label: 吐瀉發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d15
+    span:
+    - body
+    - 18838
+    - 18876
+  label: 痢疾發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d16
+    span:
+    - body
+    - 18876
+    - 19072
+  label: 瘧疾發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d17
+    span:
+    - body
+    - 19072
+    - 19145
+  label: 疫病發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d18
+    span:
+    - body
+    - 19145
+    - 19631
+  label: 咳嗽發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d19
+    span:
+    - body
+    - 19631
+    - 19886
+  label: 丹毒發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d20
+    span:
+    - body
+    - 19886
+    - 19946
+  label: 痘疹發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d21
+    span:
+    - body
+    - 19946
+    - 19984
+  label: 麻疹發搐門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d22
+    span:
+    - body
+    - 19984
+    - 19995
+  label: 搐久舌黑門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d23
+    span:
+    - body
+    - 19995
+    - 20039
+  label: 搐久便秘門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d24
+    span:
+    - body
+    - 20039
+    - 20091
+  label: 搐後睡眠不醒門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d25
+    span:
+    - body
+    - 20091
+    - 20233
+  label: 搐後自動咬牙門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d26
+    span:
+    - body
+    - 20233
+    - 20279
+  label: 搐後唇內生瘡門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d27
+    span:
+    - body
+    - 20279
+    - 20310
+  label: 搐後餘熱門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d28
+    span:
+    - body
+    - 20310
+    - 20323
+  label: 搐後喘咳門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d29
+    span:
+    - body
+    - 20323
+    - 20399
+  label: 搐後心神不寧門
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ej061_jc_000-d7d30
+    span:
+    - body
+    - 20399
+    - 20445
+  label: 痙痓類搐門
+  type: section
+  level: 2
+hash: sha256:034ea7b96de055c4af9a495bfb1b90ec773ebec631399fc38558d469ef1c8d11
