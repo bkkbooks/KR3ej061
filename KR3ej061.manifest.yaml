@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ej061_000.yaml, hash: 'sha256:7a73d41751cfa8520c970d479e5691068800246dd204a792033b312d57f47c26'}
+  - {seq: 0, filename: KR3ej061_000.yaml, hash: 'sha256:37635a674581776942d3da5f3d76b73ba232e509c9a3a7d9c7c238da9e4c6d33'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ej061_000.markers.yaml, hash: 'sha256:a898951202c039aaa195a7c624a097fd5a3a347a4865ea233856d8c4ca1f22f6'}
+  - {seq: 0, role: markers, filename: assets/KR3ej061_000.markers.yaml, hash: 'sha256:730806226de9264e8714ae61e30aeb380c6e30f98716b5a51b5fa9e46d78f584'}
 table_of_contents:
 - ref:
     seq: 0
@@ -881,7 +881,4 @@ table_of_contents:
   label: 痙痓類搐門
   type: section
   level: 2
-hash: sha256:2db99638ed3dd651a0035c8fe3a18f6dcf86e2cbd485931846f3bd91e4de5306
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3377db70779de2bbfec1652365ffe4e5012e5ef12cddc26c8dd2be9056d47668
