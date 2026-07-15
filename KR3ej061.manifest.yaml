@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ej061/v1
 canonical_location: https://kanripo.org/bkk/KR3ej061/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 幼科驚搐門
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ej061_000.yaml, hash: 'sha256:37635a674581776942d3da5f3d76b73ba232e509c9a3a7d9c7c238da9e4c6d33'}
+  - {seq: 0, filename: KR3ej061_000.yaml, hash: 'sha256:d527cfca50ae2cbfef6efdb562265436b8546b4ec8642e54b326453789e697f6'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ej061_000.markers.yaml, hash: 'sha256:730806226de9264e8714ae61e30aeb380c6e30f98716b5a51b5fa9e46d78f584'}
+  - {seq: 0, role: markers, filename: assets/KR3ej061_000.markers.yaml, hash: 'sha256:ab10b189179af1fdef0e4bca176dc4bfde1b6f61b238369ef59df42a0d2fd1a0'}
 table_of_contents:
 - ref:
     seq: 0
@@ -881,4 +881,7 @@ table_of_contents:
   label: 痙痓類搐門
   type: section
   level: 2
-hash: sha256:3377db70779de2bbfec1652365ffe4e5012e5ef12cddc26c8dd2be9056d47668
+hash: sha256:bec2ec6c81b0aee0ffde8c680b6e345d5f70c3dff7c08b4b864ac3e2d6358493
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
